@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="650" pageHeight="842" columnWidth="610" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="b8d4d124-9f90-451d-8c06-cabcd41612a5">
+	<property name="ireport.zoom" value="1.7715610000000048"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="logoPath" class="java.awt.Image"/>
+	<queryString>
+		<![CDATA[SELECT
+     admins.`nama_admin` AS adminNama,
+     resi.`no_resi` AS noResi,
+     resi.`status` AS status,
+     resi.`pengiriman` AS pengiriman,
+     resi.`updated_at` AS updatedAtAsTimestamp
+FROM
+     `admins` admins INNER JOIN `resi` resi ON admins.`id` = resi.`admin_id`]]>
+	</queryString>
+	<field name="adminNama" class="java.lang.String"/>
+	<field name="noResi" class="java.lang.String"/>
+	<field name="status" class="java.lang.String"/>
+	<field name="pengiriman" class="java.lang.String"/>
+	<field name="updatedAtAsTimestamp" class="java.sql.Timestamp"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="100" splitType="Stretch">
+			<staticText>
+				<reportElement uuid="f7eb514f-190d-4bf7-910d-754acdeb794c" x="0" y="0" width="610" height="20"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[SURAT TANDA TERIMA BARANG]]></text>
+			</staticText>
+			<image hAlign="Center" vAlign="Middle">
+				<reportElement uuid="11ccacf2-9720-4b96-a1b0-dbfa81d981ea" x="0" y="29" width="59" height="63"/>
+				<imageExpression><![CDATA[$P{logoPath}]]></imageExpression>
+			</image>
+			<line>
+				<reportElement uuid="02f942ba-f893-4612-bd9e-4a7328590978" x="0" y="96" width="610" height="1"/>
+			</line>
+			<staticText>
+				<reportElement uuid="2d6b1cbb-be2b-457b-8fca-7a6a51c72965" x="67" y="29" width="238" height="15"/>
+				<textElement verticalAlignment="Middle">
+					<font size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Es Teh Wong Solo]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="2d6b1cbb-be2b-457b-8fca-7a6a51c72965" x="67" y="44" width="238" height="15"/>
+				<textElement verticalAlignment="Middle">
+					<font size="10" isBold="false"/>
+				</textElement>
+				<text><![CDATA[Jl. Mayang Kartasura, Terik, Trangsang, Kec.Gatak,]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="2d6b1cbb-be2b-457b-8fca-7a6a51c72965" x="67" y="59" width="238" height="15"/>
+				<textElement verticalAlignment="Middle">
+					<font size="10" isBold="false"/>
+				</textElement>
+				<text><![CDATA[Kabupaten Sukoharjo, Jawa Tengah 57557]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="2d6b1cbb-be2b-457b-8fca-7a6a51c72965" x="67" y="77" width="238" height="15"/>
+				<textElement verticalAlignment="Middle">
+					<font size="10" isBold="false"/>
+				</textElement>
+				<text><![CDATA[Hp : 0821  3868 0806]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="2d6b1cbb-be2b-457b-8fca-7a6a51c72965" x="477" y="44" width="42" height="15"/>
+				<textElement verticalAlignment="Middle">
+					<font size="10" isBold="false"/>
+				</textElement>
+				<text><![CDATA[Tanggal :  ]]></text>
+			</staticText>
+			<textField>
+				<reportElement uuid="3f3a0d55-71ec-462f-a18d-e592e3b93ff9" x="519" y="44" width="91" height="15"/>
+				<textElement verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[new java.text.SimpleDateFormat("EEEE, dd MMMM yyyy", new java.util.Locale("id", "ID")).format(new java.util.Date())]]></textFieldExpression>
+			</textField>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="20" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="25" splitType="Stretch">
+			<staticText>
+				<reportElement uuid="671378ce-54cb-43e7-9998-728abac7ba8a" mode="Opaque" x="510" y="0" width="100" height="25" backcolor="#CCCCCC"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Scanned By]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="238e1e35-bdbc-4f3e-8096-f89dd2a12017" mode="Opaque" x="43" y="0" width="164" height="25" backcolor="#CCCCCC"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[No Resi]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="fd5e1797-f68c-4f9e-b048-cd161b894650" mode="Opaque" x="295" y="0" width="77" height="25" backcolor="#CCCCCC"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Pengiriman ke]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="3303230d-b226-41b3-abb5-2deda185316d" mode="Opaque" x="372" y="0" width="138" height="25" backcolor="#CCCCCC"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Scan at]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="f6d5ab9b-516f-42f4-b69b-95e12d01443c" mode="Opaque" x="207" y="0" width="88" height="25" backcolor="#CCCCCC"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Proses]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="2d6b1cbb-be2b-457b-8fca-7a6a51c72965" mode="Opaque" x="0" y="0" width="43" height="25" backcolor="#CCCCCC"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="10" isBold="false"/>
+				</textElement>
+				<text><![CDATA[No]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="25" splitType="Stretch">
+			<textField>
+				<reportElement uuid="2fc76767-49e1-43f7-9974-675cd419137e" x="510" y="0" width="100" height="25"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{adminNama}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="59e022b1-6c6e-4ff3-8047-aed12c424182" x="43" y="0" width="164" height="25"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{noResi}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="a56729b1-bb41-462b-8c6a-69fd76436bd2" x="295" y="0" width="77" height="25"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[($F{status}.equalsIgnoreCase("retur_resi") || $F{status}.equalsIgnoreCase("retur_paket")) ? "-" : $F{pengiriman}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="b8694b6f-6dd2-4327-843a-5eb2ad447d2b" x="372" y="0" width="138" height="25"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[new java.text.SimpleDateFormat("dd-MM-yyyy HH:mm:ss").format($F{updatedAtAsTimestamp})]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="9447955f-8908-4a31-96ef-5be4e937be62" x="207" y="0" width="88" height="25"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{status} == null ? "" :
+    $F{status}.equalsIgnoreCase("retur_resi") ? "Resi Retur" :
+    $F{status}.equalsIgnoreCase("retur_paket") ? "Paket Retur" :
+    $F{status}.replace("_", " ").substring(0, 1).toUpperCase() +
+    $F{status}.replace("_", " ").substring(1).toLowerCase()
+]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement uuid="4513d29d-cf64-4df3-9b73-3213582a1986" x="0" y="0" width="43" height="25"/>
+				<box>
+					<pen lineWidth="1.0"/>
+					<topPen lineWidth="1.0"/>
+					<leftPen lineWidth="1.0"/>
+					<bottomPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$V{REPORT_COUNT}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="100" splitType="Stretch">
+			<staticText>
+				<reportElement uuid="2d6b1cbb-be2b-457b-8fca-7a6a51c72965" x="85" y="85" width="155" height="15"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="10" isBold="false"/>
+				</textElement>
+				<text><![CDATA[(..................................................)]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="2d6b1cbb-be2b-457b-8fca-7a6a51c72965" x="85" y="11" width="155" height="15"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="10" isBold="false"/>
+				</textElement>
+				<text><![CDATA[(Es Teh Wong Solo)]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="2d6b1cbb-be2b-457b-8fca-7a6a51c72965" x="368" y="85" width="155" height="15"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="10" isBold="false"/>
+				</textElement>
+				<text><![CDATA[(..................................................)]]></text>
+			</staticText>
+			<staticText>
+				<reportElement uuid="2d6b1cbb-be2b-457b-8fca-7a6a51c72965" x="368" y="11" width="155" height="15"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="10" isBold="false"/>
+				</textElement>
+				<text><![CDATA[(Ekspedisi)]]></text>
+			</staticText>
+		</band>
+	</summary>
+</jasperReport>
